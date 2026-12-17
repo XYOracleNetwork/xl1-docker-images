@@ -90,8 +90,8 @@
   },
   "devDependencies": {
     "@ariestools/eslint-config-flat": "~10.1.3",
-    "@ariestools/toolchain": "~10.1.3",
-    "@ariestools/tsconfig": "~10.1.3",
+    "@ariestools/toolchain": "~11.4.0",
+    "@ariestools/tsconfig": "~11.4.0",
     "@types/node": "~26.6.4",
     "eslint": "~10.12.0",
     "eslint-import-resolver-typescript": "~4.4.5",
